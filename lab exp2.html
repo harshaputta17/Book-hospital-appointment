@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Hospital</title>
+<link rel="stylesheet" href="exp2.css">
+</head>
+<body>
+
+<header>
+  <h1>City Hospital</h1>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#appointment">Book hospital appointment</a>
+  </nav>
+</header>
+
+<main>
+  <section id="services">
+    <h2>Our services</h2>
+    <ul>
+      <li>Cardiology</li>
+      <li>Pediatrics</li>
+      <li>Orthopedics</li>
+    </ul>
+  </section>
+
+  <section id="doctors">
+    <h2>Our doctors</h2>
+    <article>
+      <h3>Dr. P.Man</h3>
+      <p>Cardiologist</p>
+    </article>
+    <article>
+      <h3>Dr. M.Women</h3>
+      <p>Pediatrician</p>
+    </article>
+  </section>
+
+  <section id="appointment">
+    <h2>Book an appointment</h2>
+    <form action="#" method="post">
+      <label for="name">Full name *</label>
+      <input type="text" id="name" name="name" autocomplete="name" placeholder=" " required>
+
+      <label for="phone">Phone number *</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder=" "
+             pattern="[0-9]{10}" title="Enter a 10 digit phone number" required>
+
+      <label for="email">Email address *</label>
+      <input type="email" id="email" name="email" autocomplete="email" placeholder=" " required>
+
+      <label for="date">Preferred date *</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="doctor">Doctor *</label>
+      <select id="doctor" name="doctor" required>
+        <option value="">Select a doctor</option>
+        <option>Dr. P.Man (Cardiology)</option>
+        <option>Dr. M.Women (Pediatrics)</option>
+      </select>
+
+      <button type="submit">Book appointment</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p><small>&copy; 2026 City Hospital</small></p>
+</footer>
+
+</body>
+</html>
